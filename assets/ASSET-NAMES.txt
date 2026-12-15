@@ -1,0 +1,10 @@
+World Words Academy image assets
+
+Included in this package:
+- hero-image.jpg — student collaboration hero photograph.
+- library-books-globe-scrabble.jpg — books and reading detail.
+- students-steps-notebooks.jpg — writing / fountain pen detail.
+- paris-2027-film-excursion.jpg — Paris excursion photograph.
+- wwa-logo.svg — minimalist open-book emblem.
+
+All four photograph filenames are already referenced by the HTML pages.
